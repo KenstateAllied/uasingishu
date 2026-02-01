@@ -5,13 +5,13 @@ import PropTypes from 'prop-types';
 
 const PopupForm = ({ show , onClose }) => {
   const [name, setName] = useState('');
-  const [reg, setReg] = useState('');
-  const [field, setField] = useState('');
-  const [location, setLocation] = useState('');
-  const [tel, setTel] = useState('');
-  const [email, setEmail] = useState('');
-  const [website, setWebsite] = useState('');
-  const [app, setApp] = useState('');
+  const [id, setReg] = useState('');
+  const [prof, setField] = useState('');
+  const [level, setLocation] = useState('');
+  const [exp, setTel] = useState('');
+  const [ward, setEmail] = useState('');
+  const [phone, setWebsite] = useState('');
+  const [email, setApp] = useState('');
 
 const handleSubmit = async (e) => {
   e.preventDefault();
@@ -22,7 +22,7 @@ const handleSubmit = async (e) => {
       headers: {
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify({ name, reg, field, location, tel, email, website, app }),
+      body: JSON.stringify({ name, id, prof, level, exp, ward, phone, email }),
     });
 
     if (res.ok) {
@@ -54,18 +54,15 @@ const handleSubmit = async (e) => {
         >
           &times;
         </button>
-
+<br></br>
+<br></br>
         <h2 className="text-xl font-semibold text-center mb-4 text-gray-800">
-          Kenyan Companies - prospective for Web Development
+          Are you a Resident of Uasin Gishu? Register now for Diaspora Jobs!
         </h2>
-        <p className="text-sm text-gray-600 text-center mb-6">
-          Company Name, Company Reg Number, Field, Location, Tel, Email, Website and App
-        </p>
-
-        <form onSubmit={handleSubmit} className="space-y-4">
+               <form onSubmit={handleSubmit} className="space-y-4">
           <input
             type="text"
-            placeholder="Company Name"
+            placeholder="Your Name"
             value={name}
             onChange={(e) => setName(e.target.value)}
             required
@@ -74,57 +71,57 @@ const handleSubmit = async (e) => {
 
            <input
             type="number"
-            placeholder="Company Reg Number"
-            value={reg}
+            placeholder="Your ID Number"
+            value={id}
             onChange={(e) => setReg(e.target.value)}
             required
             className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
           />
           <input
             type="text"
-            placeholder="Company Field"
-            value={field}
+            placeholder="Your Profession"
+            value={prof}
             onChange={(e) => setField(e.target.value)}
             required
             className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
           />
           <input
             type="text"
-            placeholder="Location"
-            value={location}
+            placeholder="Education Level"
+            value={level}
             onChange={(e) => setLocation(e.target.value)}
             required
             className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
           />
           <input
-            type="tel"
-            placeholder="Telephone"
-            value={tel}
+            type="number"
+            placeholder="Years of Experience"
+            value={exp}
             onChange={(e) => setTel(e.target.value)}
             required
             className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
           />
           <input
             type="text"
-            placeholder="Email"
-            value={email}
+            placeholder="Your Ward"
+            value={ward}
             onChange={(e) => setEmail(e.target.value)}
             required
             className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
           />
           
           <input
-            type="text"
-            placeholder="Does it have a Website?"
-            value={website}
+            type="tel"
+            placeholder="Telephone"
+            value={phone}
             onChange={(e) => setWebsite(e.target.value)}
             required
             className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"
           />
           <input
-            type="text"
-            placeholder="Does it have an App?"
-            value={app}
+            type="email"
+            placeholder="Email?"
+            value={email}
             onChange={(e) => setApp(e.target.value)}
             required
             className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-red-500"

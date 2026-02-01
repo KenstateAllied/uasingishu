@@ -2,9 +2,9 @@ import { useEffect, useState } from 'react';
 
 const images = [
   '/slider/ausi.jpg',
-  '/slider/uk.jpg',
-  '/slider/usa.jpg',
-  '/slider/can.jpg',
+  '/slider/nurses.jpg',
+  '/slider/qatar.jpg',
+  '/slider/saudia.jpg',
   '/slider/dubai.png',
 ];
 

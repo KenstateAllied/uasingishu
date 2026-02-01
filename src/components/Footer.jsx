@@ -5,8 +5,8 @@ const Footer = () => {
     <footer   data-aos="fade-up" className="bg-gray-900 text-white py-10">
       <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-8">
         <div>
-          <h3 className="text-xl font-bold mb-4">Transflight Overseas</h3>
-          <p className="text-sm text-gray-400">Your trusted partner for work & studies abroad.</p>
+          <h3 className="text-xl font-bold mb-4">Gov Jonathan Bii Enpowerment</h3>
+          <p className="text-sm text-gray-400">Uasin Gishu Diaspora Jobs Portal.</p>
         </div>
         <div>
           <h4 className="font-semibold mb-2">Quick Links</h4>
@@ -36,7 +36,7 @@ const Footer = () => {
         </div>
       </div>
       <div className="text-center text-sm text-gray-500 mt-8">
-        © {new Date().getFullYear()} Transflight Overseas Limited. All rights reserved.
+        © {new Date().getFullYear()} Uasin Gishu Diaspora Jobs Portal. All rights reserved.
       </div>
     </footer>
   );
